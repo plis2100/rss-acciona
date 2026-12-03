@@ -5,8 +5,24 @@
     <link>https://www.acciona.com/es/actualidad/noticias</link>
     <description>Últimas noticias publicadas por ACCIONA</description>
     <language>es</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:42:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:48:10 +0000</lastBuildDate>
     <ns0:link href="https://www.acciona.com/es/actualidad/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ACCIONA se adjudica un contrato para la línea Ontario del metro de Toronto, por €1.932 millones</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/acciona-se-adjudica-un-contrato-para-la-linea-ontario-del-metro-de-toronto-por-1960-millones</link>
+      <description>Reducirá el trayecto total a menos de 30 minutos, frente a los 70 minutos actuales, y aliviará la co...</description>
+      <category>Transporte</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-se-adjudica-un-contrato-para-la-linea-ontario-del-metro-de-toronto-por-1960-millones</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ACCIONA construirá uno de los mayores complejos fotovoltaicos de Perú</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/acciona-construira-uno-de-los-mayores-complejos-fotovoltaicos-de-peru</link>
+      <description>El proyecto incluye una planta solar de 257MW y las infraestructuras necesarias para su integración ...</description>
+      <category>Energía</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-construira-uno-de-los-mayores-complejos-fotovoltaicos-de-peru</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ACCIONA transforma el Huerto de Calixto y Melibea en el epicentro de la Navidad salmantina</title>
       <link>https://www.acciona.com/es/actualidad/noticias/acciona-transforma-el-huerto-de-calixto-y-melibea-en-el-epicentro-de-la-navidad-salmantina</link>
@@ -393,22 +409,6 @@
       <category>Corporativo</category>
       <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/decimo-aniversario-integracion-nordex-acciona-windpower</guid>
       <pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ACCIONA Cultura crea una experiencia immersiva para el Museo del Galeón en Filipinas</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/acciona-cultura-crea-experiencia-immersiva-museo-galeon-filipinas</link>
-      <description>ACCIONA Cultura ha diseñado y producido una experiencia audiovisual inmersiva para el Museo del Gale...</description>
-      <category>Ciudades</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-cultura-crea-experiencia-immersiva-museo-galeon-filipinas</guid>
-      <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ACCIONA comienza las obras del nuevo puente de la I-10 sobre el río Calcasieu (Luisiana)</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/acciona-comienza-obras-nuevo-puente-i-10-sobre-rio-calcasieu-luisiana</link>
-      <description>Se trata de una concesión de colaboración público-privada a largo plazo, en virtud de la cual el con...</description>
-      <category>Transporte</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-comienza-obras-nuevo-puente-i-10-sobre-rio-calcasieu-luisiana</guid>
-      <pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
