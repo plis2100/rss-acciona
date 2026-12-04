@@ -5,8 +5,16 @@
     <link>https://www.acciona.com/es/actualidad/noticias</link>
     <description>Últimas noticias publicadas por ACCIONA</description>
     <language>es</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:48:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:04:00 +0000</lastBuildDate>
     <ns0:link href="https://www.acciona.com/es/actualidad/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ACCIONA se adjudica las obras de ampliación del puerto de Almería</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/acciona-se-adjudica-las-obras-de-ampliacion-del-puerto-de-almeria</link>
+      <description>ACCIONA se adjudica por 29,5 millones de euros la ampliación del Muelle de Pechina en el puerto de A...</description>
+      <category>Transporte</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-se-adjudica-las-obras-de-ampliacion-del-puerto-de-almeria</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ACCIONA se adjudica un contrato para la línea Ontario del metro de Toronto, por €1.932 millones</title>
       <link>https://www.acciona.com/es/actualidad/noticias/acciona-se-adjudica-un-contrato-para-la-linea-ontario-del-metro-de-toronto-por-1960-millones</link>
@@ -401,14 +409,6 @@
       <category>Corporativo</category>
       <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/accionaorg-extiende-electricidad-agua-comunidades-remotas</guid>
       <pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>José Manuel Entrecanales: "El liderazgo europeo depende de la integración, la escala y la protección de industrias estratégicas"</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/decimo-aniversario-integracion-nordex-acciona-windpower</link>
-      <description>Un acto en Hamburgo celebra el décimo aniversario de la integración de Nordex y ACCIONA Windpower</description>
-      <category>Corporativo</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/decimo-aniversario-integracion-nordex-acciona-windpower</guid>
-      <pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
