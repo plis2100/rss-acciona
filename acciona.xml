@@ -5,8 +5,32 @@
     <link>https://www.acciona.com/es/actualidad/noticias</link>
     <description>Últimas noticias publicadas por ACCIONA</description>
     <language>es</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:47:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:24:06 +0000</lastBuildDate>
     <ns0:link href="https://www.acciona.com/es/actualidad/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ACCIONA se adjudica uno de los mayores proyectos de movilidad de cara a los Juegos Olímpicos de Brisbane 2032</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/acciona-se-adjudica-mayores-proyectos-movilidad-cara-juegos-olimpicos-brisbane-2032</link>
+      <description>Los trabajos contemplan iluminación alimentada por energía solar, estaciones con emisiones netas cer...</description>
+      <category>Transporte</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-se-adjudica-mayores-proyectos-movilidad-cara-juegos-olimpicos-brisbane-2032</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ACCIONA Energía amplía su infraestructura de recarga en ocho de sus estaciones</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/acciona-energia-amplia-infraestructura-recarga-ocho-estaciones</link>
+      <description>ACCIONA Energía llevará a cabo la ampliación y modernización de ocho estaciones de recarga de vehícu...</description>
+      <category>Energía</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-energia-amplia-infraestructura-recarga-ocho-estaciones</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ACCIONA, preseleccionada para la ampliación del tren ligero de Sídney</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/acciona-preseleccionada-para-la-ampliacion-del-tren-ligero-de-sidney</link>
+      <description>El proyecto ampliará la red con 4,5 kilómetros de vía doble, nueve paradas y un nuevo puente sobre e...</description>
+      <category>Transporte</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-preseleccionada-para-la-ampliacion-del-tren-ligero-de-sidney</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ACCIONA se adjudica las obras de ampliación del puerto de Almería</title>
       <link>https://www.acciona.com/es/actualidad/noticias/acciona-se-adjudica-las-obras-de-ampliacion-del-puerto-de-almeria</link>
@@ -385,30 +409,6 @@
       <category>Transporte</category>
       <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-ejecutara-proyecto-ferroviario-queensland-australia</guid>
       <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ACCIONA se adjudica el saneamiento de 85 municipios al noreste de Brasil</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/acciona-adjudica-saneamiento-85-municipios-noreste-brasil</link>
-      <description>La Compañía de Aguas y Alcantarillado de Paraíba ha adjudicado a ACCIONA el servicio de saneamiento ...</description>
-      <category>Agua</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-adjudica-saneamiento-85-municipios-noreste-brasil</guid>
-      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ACCIONA cierra un préstamo sindicado verde de £125 millones</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/acciona-cierra-prestamo-sindicado-verde-125-millones</link>
-      <description>ACCIONA anunció hoy el cierre de un préstamo sindicado verde de £125 millones (€145 millones) a seis...</description>
-      <category>Corporativo</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-cierra-prestamo-sindicado-verde-125-millones</guid>
-      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>acciona.org extiende electricidad y agua a 200.000 personas (+24%) en comunidades remotas</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/accionaorg-extiende-electricidad-agua-comunidades-remotas</link>
-      <description>acciona.org, la fundación corporativa de ACCIONA, extendió en 2025 el acceso a electricidad renovabl...</description>
-      <category>Corporativo</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/accionaorg-extiende-electricidad-agua-comunidades-remotas</guid>
-      <pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
