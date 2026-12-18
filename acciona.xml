@@ -5,14 +5,30 @@
     <link>https://www.acciona.com/es/actualidad/noticias</link>
     <description>Últimas noticias publicadas por ACCIONA</description>
     <language>es</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:26:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:00:09 +0000</lastBuildDate>
     <ns0:link href="https://www.acciona.com/es/actualidad/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ACCIONA transformará Mestalla en un gran proyecto de regeneración urbana</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/acciona-transformara-mestalla-en-un-gran-proyecto-de-regeneracion-urbana</link>
+      <description>ACCIONA y el Valencia CF han alcanzado un acuerdo para la adquisición de los terrenos propiedad del ...</description>
+      <category>Inmobiliaria</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-transformara-mestalla-en-un-gran-proyecto-de-regeneracion-urbana</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ACCIONA, seleccionada para uno de los mayores proyectos hidroeléctricos de Australia</title>
       <link>https://www.acciona.com/es/actualidad/noticias/acciona-seleccionada-para-uno-de-los-mayores-proyectos-hidroelectricos-de-australia</link>
       <description>La modernización de la central de Tarraleah, valorada en €1.200 millones, permitirá elevar a más del...</description>
       <category>Energía</category>
       <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-seleccionada-para-uno-de-los-mayores-proyectos-hidroelectricos-de-australia</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ACCIONA y ACCIONA Energía acuerdan fusionarse para reforzar capacidad de inversión y simplificar estructura societaria</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/acciona-y-acciona-energia-acuerdan-fusionarse</link>
+      <description>Los consejos de administración de ACCIONA y de ACCIONA Energía han comunicado hoy a la Comisión Naci...</description>
+      <category>Corporativo</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-y-acciona-energia-acuerdan-fusionarse</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -392,23 +408,6 @@
       <category>Ciudades</category>
       <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/silence-lanza-configurador-online-personalizar-s04-nanocar-electrico</guid>
       <pubDate>Fri, 05 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>José Manuel Entrecanales: "La electricidad renovable es un activo de seguridad nacional"</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/jose-manuel-entrecanales-electricidad-renovable-activo-seguridad-nacional</link>
-      <description>José Manuel Entrecanales, presidente de ACCIONA Energía, afirmó hoy en su discurso ante la Junta Gen...</description>
-      <category>Energía</category>
-      <category>Corporativo</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/jose-manuel-entrecanales-electricidad-renovable-activo-seguridad-nacional</guid>
-      <pubDate>Thu, 04 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Abre sus puertas "Las Piedras del Cielo" la exposición fotográfica de Isabel Muñoz inspirada en el Escorial</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/abre-puertas-piedras-cielo-exposicion-fotografica-isabel-munoz-inspirada-escorial</link>
-      <description>Esta es la tercera edición del proyecto Cuadernos de Campo en el que ACCIONA, Patrimonio Nacional y ...</description>
-      <category>Corporativo</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/abre-puertas-piedras-cielo-exposicion-fotografica-isabel-munoz-inspirada-escorial</guid>
-      <pubDate>Wed, 03 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
