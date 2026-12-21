@@ -5,8 +5,24 @@
     <link>https://www.acciona.com/es/actualidad/noticias</link>
     <description>Últimas noticias publicadas por ACCIONA</description>
     <language>es</language>
-    <lastBuildDate>Sun, 20 Dec 2026 17:50:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:46:37 +0000</lastBuildDate>
     <ns0:link href="https://www.acciona.com/es/actualidad/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ACCIONA diseña y produce 'Navigalia', el espectáculo audiovisual protagonista de la Navidad sevillana</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/acciona-disena-y-produce-navigalia-espectaculo-audiovisual-protagonista-de-la-navidad-sevillana</link>
+      <description>Esta edición, titulada ‘El tiempo es un regalo’, repasa la historia de la capital andaluza y cómo se...</description>
+      <category>Sociales</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-disena-y-produce-navigalia-espectaculo-audiovisual-protagonista-de-la-navidad-sevillana</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ACCIONA inicia la construcción de las torres del enlace eléctrico de Ica-Poroma, en Lima</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/acciona-inicia-construccion-torres-enlace-electrico-ica-poroma-lima</link>
+      <description>La infraestructura, que cuenta con más de 150 kilómetros, facilitará la integración de nueva generac...</description>
+      <category>Transporte</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-inicia-construccion-torres-enlace-electrico-ica-poroma-lima</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ACCIONA transformará Mestalla en un gran proyecto de regeneración urbana</title>
       <link>https://www.acciona.com/es/actualidad/noticias/acciona-transformara-mestalla-en-un-gran-proyecto-de-regeneracion-urbana</link>
@@ -392,22 +408,6 @@
       <category>Corporativo</category>
       <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/accionaorg-inicia-su-actividad-en-brasil-con-un-proyecto-de-acceso-a-energia-limpia</guid>
       <pubDate>Mon, 08 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ACCIONA Energía acuerda la venta de 64MW hidráulicos a White Summit Capital</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/acciona-energia-acuerda-venta-64mw-hidraulicos-white-summit-capital</link>
-      <description>ACCIONA Energía ha alcanzado un acuerdo para la venta de 64MW hidráulicos en España con White Summit...</description>
-      <category>Energía</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-energia-acuerda-venta-64mw-hidraulicos-white-summit-capital</guid>
-      <pubDate>Fri, 05 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Silence lanza un configurador online para personalizar el S04, su nanocar eléctrico</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/silence-lanza-configurador-online-personalizar-s04-nanocar-electrico</link>
-      <description>Silence presentó hoy, en la Feria del Vehículo Eléctrico de Madrid, su nuevo configurador online par...</description>
-      <category>Ciudades</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/silence-lanza-configurador-online-personalizar-s04-nanocar-electrico</guid>
-      <pubDate>Fri, 05 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
