@@ -5,8 +5,16 @@
     <link>https://www.acciona.com/es/actualidad/noticias</link>
     <description>Últimas noticias publicadas por ACCIONA</description>
     <language>es</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:01:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:04:34 +0000</lastBuildDate>
     <ns0:link href="https://www.acciona.com/es/actualidad/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Inaugurado el soterramiento de la A-5, en Madrid</title>
+      <link>https://www.acciona.com/es/actualidad/noticias/inaugurado-soterramiento-a5-madrid</link>
+      <description>El túnel, de 3,3 kilómetros y tres carriles por sentido, permitirá recuperar para la ciudad el espac...</description>
+      <category>Transporte</category>
+      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/inaugurado-soterramiento-a5-madrid</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ACCIONA cierra un préstamo de más de €1.130 millones con el apoyo de la agencia de crédito a la exportación alemana</title>
       <link>https://www.acciona.com/es/actualidad/noticias/acciona-cierra-prestamo-1130-millones-apoyo-agencia-credito-exportacion-alemana</link>
@@ -400,14 +408,6 @@
       <category>Corporativo</category>
       <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/accionaorg-fundacion-unzu-oroz-llevan-energia-familias-isla-araceli-filipinas</guid>
       <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ACCIONA Energía duplica su apuesta por el almacenamiento en Chile</title>
-      <link>https://www.acciona.com/es/actualidad/noticias/acciona-energia-duplica-apuesta-almacenamiento-chile</link>
-      <description>ACCIONA Energía construirá un nuevo sistema de almacenamiento en baterías de 1GWh en Chile, reforzan...</description>
-      <category>Energía</category>
-      <guid isPermaLink="true">https://www.acciona.com/es/actualidad/noticias/acciona-energia-duplica-apuesta-almacenamiento-chile</guid>
-      <pubDate>Mon, 08 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
